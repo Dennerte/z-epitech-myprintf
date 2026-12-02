@@ -4,6 +4,11 @@ A custom C implementation of formatted output. It parses conversion specifiers, 
 
 Completed as part of the Epitech Barcelona minor.
 
+## Techniques covered
+
+- Variadic argument handling and parsing of format flags, width, precision, and length modifiers.
+- Numeric formatting and conversion to different bases.
+
 ## Build and run
 
 From the repository root in a Linux shell, with Make and Clang installed:
